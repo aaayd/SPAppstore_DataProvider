@@ -1,0 +1,9 @@
+{
+ "id": "en",
+ "code": "en-GB",
+ "title": "English",
+ "english": "English",
+ "offer": "We have detected your language, but the language pack is not installed. Would you like to install it?",
+ "bundled": true,
+ "words": {}
+}

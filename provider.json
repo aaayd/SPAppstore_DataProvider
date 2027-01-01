@@ -1,0 +1,10 @@
+{
+ "format": 1,
+ "name": "SPAppstore data",
+ "provides": {
+  "languages": {
+   "index": "languages/index.json",
+   "about": "The languages of Homebrew's screen, one file each. English is in Homebrew itself."
+  }
+ }
+}
