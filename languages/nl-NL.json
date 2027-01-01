@@ -439,7 +439,7 @@
   "Nothing was installed.": "Er is niets geïnstalleerd.",
   "It was not installed.": "De installatie is niet uitgevoerd.",
   "Try again in a moment.": "Probeer het zo nog eens.",
-  "Try again later.": "Probeer het later opnieuw.",
+  "Try again later.": "Probeer het later.",
   "Refresh and try again.": "Vernieuw de lijst en probeer het opnieuw.",
   "If the app is open, restart the unit and try again.": "Is de app open? Start het systeem opnieuw op en probeer het nog eens.",
   "Restart the unit.": "Start het systeem opnieuw op.",
@@ -821,6 +821,16 @@
   "Uninstalling the app": "App verwijderen",
   "The app was not installed": "De app is niet geïnstalleerd",
   "The app installed": "App geïnstalleerd",
-  "Installing the app": "App installeren"
+  "Installing the app": "App installeren",
+  "Looking for more languages...": "Zoeken naar meer talen…",
+  "Homebrew tries again by itself.": "Poging volgt.",
+  "It is too large.": "Het bestand is te groot.",
+  "The list of languages cannot be read.": "De lijst met talen kan niet worden gelezen.",
+  "The language could not be downloaded.": "Download mislukt.",
+  "The language could not be saved.": "Opslaan mislukt.",
+  "The file is not the one that the list names.": "Fout bestand.",
+  "Another language is being downloaded.": "Er wordt al een ander taalpakket gedownload.",
+  "The app could not be moved into place, and the version before could not be put back yet.": "De app kon niet op de juiste plek worden gezet en de vorige versie kon nog niet worden teruggezet.",
+  "The version before of an app is still in the work folder and could not be put back.": "Herstel mislukt. Een vorige appversie staat nog in de werkmap."
  }
 }

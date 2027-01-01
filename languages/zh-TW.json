@@ -820,6 +820,16 @@
   "Uninstalling the app": "正在解除安裝應用程式",
   "The app was not installed": "應用程式安裝失敗",
   "The app installed": "應用程式已安裝",
-  "Installing the app": "正在安裝應用程式"
+  "Installing the app": "正在安裝應用程式",
+  "Looking for more languages...": "正在尋找更多語言…",
+  "Homebrew tries again by itself.": "將自動重試。",
+  "It is too large.": "檔案過大。",
+  "The list of languages cannot be read.": "無法讀取語言清單。",
+  "The language could not be downloaded.": "無法下載語言套件。",
+  "The language could not be saved.": "無法儲存語言套件。",
+  "The file is not the one that the list names.": "檔案與清單不符。",
+  "Another language is being downloaded.": "正在下載其他語言套件。",
+  "The app could not be moved into place, and the version before could not be put back yet.": "無法將應用程式移至安裝位置，也暫時無法還原舊版。",
+  "The version before of an app is still in the work folder and could not be put back.": "某個應用程式的舊版仍在工作資料夾中，無法還原。"
  }
 }
