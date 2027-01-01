@@ -7,7 +7,7 @@
   {"id": "bs", "code": "bs-BA", "title": "Bosanski", "english": "Bosnian", "file": "bs-BA.json", "size": 68449, "sha256": "cbfe14b5605536d20ddf56ec9ee79f58118aa0f14de064e7f997b96d459adac0", "texts": 808},
   {"id": "bg", "code": "bg-BG", "title": "Български", "english": "Bulgarian", "file": "bg-BG.json", "size": 91794, "sha256": "bf0f155caa107451037b47d4b9c9c93866c22dad91a5f43aecd8ac079fc8fd10", "texts": 808},
   {"id": "zh-Hans", "code": "zh-CN", "title": "简体中文", "english": "Chinese (Simplified)", "file": "zh-CN.json", "size": 55845, "sha256": "b305b98f1f2d080ec49824b0f30f8ecff99ee8602f3b63ed7bbb75605f7882d7", "texts": 740},
-  {"id": "zh-Hant", "code": "zh-TW", "title": "繁體中文", "english": "Chinese (Traditional)", "file": "zh-TW.json", "size": 64506, "sha256": "68d166c12346931a88157dee95259891506ad137c765c75e0be4a08ca8223cf7", "texts": 815},
+  {"id": "zh-Hant", "code": "zh-TW", "title": "繁體中文", "english": "Chinese (Traditional)", "file": "zh-TW.json", "size": 64543, "sha256": "e2490aaa634fa2bcfcf07570cf10debaecab975d16583dd0a45b9b9c14a6e102", "texts": 815},
   {"id": "hr", "code": "hr-HR", "title": "Hrvatski", "english": "Croatian", "file": "hr-HR.json", "size": 68776, "sha256": "8f4e62037835dd1282a301d43ef9c708c2ff7c05ac1b7a75a734de639e7bd6b6", "texts": 808},
   {"id": "cs", "code": "cs-CZ", "title": "Čeština", "english": "Czech", "file": "cs-CZ.json", "size": 68387, "sha256": "fd83f8d1f119ccc4c97fcbbac7d737c7b6a259c0814d3575335b342291800a69", "texts": 808},
   {"id": "da", "code": "da-DK", "title": "Dansk", "english": "Danish", "file": "da-DK.json", "size": 64619, "sha256": "67f1112671a253665090fc79967ca9e762efcb30c4433db9a23ffff0eb1fe7c9", "texts": 808},
