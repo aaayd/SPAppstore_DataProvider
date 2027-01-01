@@ -900,6 +900,17 @@
   "the unit's network framework rejected the registration": "įrenginio tinklo sistema atmetė registraciją",
   "the unit's network framework rejected the registration (%1)": "įrenginio tinklo sistema atmetė registraciją (%1)",
   "there is not enough memory to read it": "nepakanka darbinės atminties jam nuskaityti",
-  "what was written could not be read again.": "įrašytų duomenų nuskaityti nepavyko."
+  "what was written could not be read again.": "įrašytų duomenų nuskaityti nepavyko.",
+  "Looking for more languages...": "Ieškoma daugiau kalbų...",
+  "Homebrew tries again by itself.": "Homebrew pati bandys dar kartą.",
+  "The app could not be moved into place, and the version before could not be put back yet.": "Nepavyko perkelti programos į jos vietą, o ankstesnės versijos kol kas nepavyko grąžinti.",
+  "It is too large.": "Failas per didelis.",
+  "The list of languages cannot be read.": "Kalbų sąrašo nuskaityti nepavyko.",
+  "The language could not be downloaded.": "Kalbos atsisiųsti nepavyko.",
+  "The language could not be saved.": "Kalbos įrašyti nepavyko.",
+  "The file is not the one that the list names.": "Failas ne tas, kuris nurodytas sąraše.",
+  "This Homebrew has nowhere to get languages from.": "Šioje Homebrew versijoje nenurodyta, iš kur atsisiųsti kalbas.",
+  "Another language is being downloaded.": "Jau atsisiunčiama kita kalba.",
+  "The version before of an app is still in the work folder and could not be put back.": "Ankstesnė programos versija liko darbiniame aplanke, jos grąžinti nepavyko."
  }
 }
