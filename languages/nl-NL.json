@@ -821,6 +821,15 @@
   "Uninstalling the app": "App verwijderen",
   "The app was not installed": "De app is niet geïnstalleerd",
   "The app installed": "App geïnstalleerd",
-  "Installing the app": "App installeren"
+  "Installing the app": "App installeren",
+  "Looking for more languages...": "Zoeken naar meer talen…",
+  "It is too large.": "Het bestand is te groot.",
+  "The list of languages cannot be read.": "De lijst met talen kan niet worden gelezen.",
+  "The language could not be downloaded.": "Taalpakket downloaden mislukt.",
+  "The language could not be saved.": "Taalpakket opslaan mislukt.",
+  "The file is not the one that the list names.": "Verkeerd bestand.",
+  "Another language is being downloaded.": "Er wordt al een ander taalpakket gedownload.",
+  "The app could not be moved into place, and the version before could not be put back yet.": "De app kon niet op de juiste plek worden gezet en de vorige versie kon nog niet worden teruggezet.",
+  "The version before of an app is still in the work folder and could not be put back.": "Herstel mislukt. Een vorige appversie staat nog in de werkmap."
  }
 }

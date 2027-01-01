@@ -821,6 +821,15 @@
   "Uninstalling the app": "Desinstalando la app",
   "The app was not installed": "No se ha instalado la app",
   "The app installed": "App instalada",
-  "Installing the app": "Instalando la app"
+  "Installing the app": "Instalando la app",
+  "Looking for more languages...": "Buscando más idiomas…",
+  "It is too large.": "El archivo es demasiado grande.",
+  "The list of languages cannot be read.": "No se puede leer la lista de idiomas.",
+  "The language could not be downloaded.": "No se ha podido descargar el idioma.",
+  "The language could not be saved.": "No se ha podido guardar el idioma.",
+  "The file is not the one that the list names.": "Archivo erróneo.",
+  "Another language is being downloaded.": "Se está descargando otro idioma.",
+  "The app could not be moved into place, and the version before could not be put back yet.": "No se ha podido mover la app a su sitio ni restaurar aún la versión anterior.",
+  "The version before of an app is still in the work folder and could not be put back.": "Una versión anterior sigue sin restaurar en la carpeta de trabajo."
  }
 }

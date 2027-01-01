@@ -821,6 +821,15 @@
   "Uninstalling the app": "Uygulama kaldırılıyor",
   "The app was not installed": "Uygulama yüklenemedi",
   "The app installed": "Uygulama yüklendi",
-  "Installing the app": "Uygulama yükleniyor"
+  "Installing the app": "Uygulama yükleniyor",
+  "Looking for more languages...": "Diğer diller aranıyor…",
+  "It is too large.": "Dosya çok büyük.",
+  "The list of languages cannot be read.": "Dil listesi okunamıyor.",
+  "The language could not be downloaded.": "Dil paketi indirilemedi.",
+  "The language could not be saved.": "Dil paketi kaydedilemedi.",
+  "The file is not the one that the list names.": "Dosya uyuşmuyor.",
+  "Another language is being downloaded.": "Başka bir dil paketi indiriliyor.",
+  "The app could not be moved into place, and the version before could not be put back yet.": "Uygulama yerine taşınamadı ve önceki sürüm henüz geri yüklenemedi.",
+  "The version before of an app is still in the work folder and could not be put back.": "Bir uygulamanın önceki sürümü hâlâ çalışma klasöründe ve geri yüklenemedi."
  }
 }
