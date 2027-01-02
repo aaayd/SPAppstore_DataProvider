@@ -889,6 +889,25 @@
   "Uninstalling the app": "Удаление приложения",
   "The app was not installed": "Приложение не установлено",
   "The app installed": "Приложение установлено",
-  "Installing the app": "Установка приложения"
+  "Installing the app": "Установка приложения",
+  "Install to manage this app again.": "Установите, чтобы снова управлять приложением.",
+  "Not supported": "Не поддерживается",
+  "Looking for more languages...": "Поиск других языков...",
+  "Homebrew tries again by itself.": "Homebrew автоматически попробует снова.",
+  "Other apps stay on the unit.": "Другие приложения останутся на устройстве.",
+  "It may still be running in the background.": "Возможно, оно ещё работает в фоне.",
+  "Disconnect any phone using the app, switch to the radio and open another app.": "Отключите телефоны, которые используют это приложение, переключитесь на радио и откройте другое приложение.",
+  "When the bars disappear, try again.": "Когда движущиеся полоски исчезнут, попробуйте снова.",
+  "The app could not be moved into place, and the version before could not be put back yet.": "Не удалось переместить приложение на его место, а предыдущую версию пока не удалось восстановить.",
+  "It is too large.": "Файл слишком большой.",
+  "The list of languages cannot be read.": "Не удаётся прочитать список языков.",
+  "The language could not be downloaded.": "Не удалось скачать язык.",
+  "The language could not be saved.": "Не удалось сохранить язык.",
+  "The file is not the one that the list names.": "Это не тот файл, который указан в списке.",
+  "This Homebrew has nowhere to get languages from.": "В этом Homebrew не указано, откуда скачивать языки.",
+  "Another language is being downloaded.": "Уже скачивается другой язык.",
+  "The USB stick is still being written to.": "На USB-флешку ещё идёт запись.",
+  "Leave it in, wait a moment and tap again.": "Не вынимайте её, немного подождите и нажмите снова.",
+  "The version before of an app is still in the work folder and could not be put back.": "Предыдущая версия одного из приложений ещё находится в рабочей папке, и восстановить её не удалось."
  }
 }
