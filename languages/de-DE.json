@@ -816,6 +816,25 @@
   "Uninstalling the app": "App wird deinstalliert",
   "The app was not installed": "Die App wurde nicht installiert",
   "The app installed": "App installiert",
-  "Installing the app": "App wird installiert"
+  "Installing the app": "App wird installiert",
+  "Install to manage this app again.": "Installieren, um diese App wieder zu verwalten.",
+  "Not supported": "Nicht unterstützt",
+  "Looking for more languages...": "Weitere Sprachen werden gesucht...",
+  "Homebrew tries again by itself.": "Homebrew versucht es automatisch erneut.",
+  "Other apps stay on the unit.": "Andere Apps bleiben auf dem Gerät.",
+  "It may still be running in the background.": "Sie läuft möglicherweise noch im Hintergrund.",
+  "Disconnect any phone using the app, switch to the radio and open another app.": "Trennen Sie Telefone, die die App verwenden, wechseln Sie zum Radio und öffnen Sie eine andere App.",
+  "When the bars disappear, try again.": "Wenn die bewegten Balken verschwinden, versuchen Sie es erneut.",
+  "The app could not be moved into place, and the version before could not be put back yet.": "Die App konnte nicht an ihren Platz verschoben werden, und die vorherige Version konnte noch nicht wiederhergestellt werden.",
+  "It is too large.": "Die Datei ist zu groß.",
+  "The list of languages cannot be read.": "Die Liste der Sprachen kann nicht gelesen werden.",
+  "The language could not be downloaded.": "Die Sprache konnte nicht heruntergeladen werden.",
+  "The language could not be saved.": "Die Sprache konnte nicht gespeichert werden.",
+  "The file is not the one that the list names.": "Das ist nicht die Datei, die in der Liste angegeben ist.",
+  "This Homebrew has nowhere to get languages from.": "Für dieses Homebrew ist keine Quelle für Sprachen festgelegt.",
+  "Another language is being downloaded.": "Eine andere Sprache wird gerade heruntergeladen.",
+  "The USB stick is still being written to.": "Auf den USB-Stick wird noch geschrieben.",
+  "Leave it in, wait a moment and tap again.": "Lassen Sie ihn stecken, warten Sie einen Moment und tippen Sie erneut.",
+  "The version before of an app is still in the work folder and could not be put back.": "Die vorherige Version einer App liegt noch im Arbeitsordner und konnte nicht wiederhergestellt werden."
  }
 }

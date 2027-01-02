@@ -877,6 +877,25 @@
   "Uninstalling the app": "Odinstalowywanie aplikacji",
   "The app was not installed": "Nie zainstalowano aplikacji",
   "The app installed": "Zainstalowano aplikację",
-  "Installing the app": "Instalowanie aplikacji"
+  "Installing the app": "Instalowanie aplikacji",
+  "Install to manage this app again.": "Zainstaluj, aby znów zarządzać tą aplikacją.",
+  "Not supported": "Nieobsługiwane",
+  "Looking for more languages...": "Szukanie kolejnych języków...",
+  "Homebrew tries again by itself.": "Homebrew automatycznie spróbuje ponownie.",
+  "Other apps stay on the unit.": "Inne aplikacje pozostaną w systemie.",
+  "It may still be running in the background.": "Może nadal działać w tle.",
+  "Disconnect any phone using the app, switch to the radio and open another app.": "Odłącz telefony korzystające z tej aplikacji, przełącz na radio i otwórz inną aplikację.",
+  "When the bars disappear, try again.": "Gdy ruchome paski znikną, spróbuj ponownie.",
+  "The app could not be moved into place, and the version before could not be put back yet.": "Nie udało się umieścić aplikacji na miejscu, a poprzedniej wersji jeszcze nie udało się przywrócić.",
+  "It is too large.": "Plik jest za duży.",
+  "The list of languages cannot be read.": "Nie można odczytać listy języków.",
+  "The language could not be downloaded.": "Nie udało się pobrać języka.",
+  "The language could not be saved.": "Nie udało się zapisać języka.",
+  "The file is not the one that the list names.": "To nie jest plik podany na liście.",
+  "This Homebrew has nowhere to get languages from.": "W tym Homebrew nie podano, skąd pobierać języki.",
+  "Another language is being downloaded.": "Trwa już pobieranie innego języka.",
+  "The USB stick is still being written to.": "Na pamięci USB nadal trwa zapis.",
+  "Leave it in, wait a moment and tap again.": "Nie wyjmuj jej, odczekaj chwilę i dotknij ponownie.",
+  "The version before of an app is still in the work folder and could not be put back.": "Poprzednia wersja jednej z aplikacji jest nadal w folderze roboczym i nie udało się jej przywrócić."
  }
 }
